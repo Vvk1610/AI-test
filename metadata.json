@@ -1,0 +1,6 @@
+{
+  "name": "Doc QA Chatbot",
+  "description": "A document-based Question Answering Chatbot that parses DOCX documents and answers questions strictly based on international contexts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
